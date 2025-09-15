@@ -1,0 +1,45 @@
+/* Write your CSS here */
+.mainContainer {
+  font-family: 'Roboto';
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png');
+  background-size: cover;
+  height: 100vh;
+}
+.subContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #cfcccc;
+  box-shadow:5px 5px 10px rgb(196, 194, 194);
+  padding: 20px;
+}
+.heading {
+  color: #0b69ff;
+  font-size: 28px;
+}
+.description {
+  color: #333333;
+  margin-bottom: 30px;
+  width: 250px;
+  text-align: center;
+}
+.button {
+  color: #e4ebf3;
+  border-radius: 5px;
+  background-color: #0b69ff;
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+}
+.num {
+  color: #0b69ff;
+  font-size: 36px;
+  font-weight: bold;
+}
